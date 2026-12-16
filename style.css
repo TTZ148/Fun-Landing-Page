@@ -60,3 +60,34 @@ button{
   color: white;
   background: blue;
 }
+
+.info-box{
+  margin-top: 50px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.more-pics{
+  display: flex; 
+  gap: 50px;
+  border-block: 4px;
+  border-block-color: blue;
+}
+
+.pic-info{
+  display: flex;
+  flex-direction: row;
+  justify-content: space-evenly;
+  flex-wrap: wrap;
+}
+
+p{
+  display: flex;
+  justify-content: space-evenly;
+  gap: 50px;
+  height: 100px;
+  width: 300px;
+}
+
