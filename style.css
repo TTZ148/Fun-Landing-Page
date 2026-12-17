@@ -111,3 +111,32 @@ button{
 .inspo-box strong{
     margin-left: 600px;
 }
+
+.signup-box{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100px;
+  flex: 1;
+}
+
+.signup-box-content{
+    background-color: rgb(128, 166, 231);
+    color: white;
+    display: flex;
+    align-items: center;
+    padding: 36px;
+    margin: 80px;
+}
+
+.signup-box button{
+  background-color: rgb(128, 166, 231)
+}
+
+.footer-box{
+  background-color: navy;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
