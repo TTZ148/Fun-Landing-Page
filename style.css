@@ -98,3 +98,16 @@ button{
     text-align: left;
 }
 
+.inspo-box{
+    display: flex;
+    flex-direction: column;
+    background-color: grey;
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.inspo-box strong{
+    margin-left: 600px;
+}
