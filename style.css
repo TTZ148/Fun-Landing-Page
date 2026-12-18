@@ -38,16 +38,15 @@ a{
 
 .welcome-box{
   background-color: navy;
-  margin-top: 50px;
+  border-top: 50px solid navy;
   color: white;
   display: flex;
   justify-content: space-evenly;
 }
 
 .welcome-container{
-  display: flex;
-  height: 125px;
-  width: 500px;
+  height: 90px;
+  width: 300px;
 }
 
 img{
@@ -59,6 +58,12 @@ button{
   width: 75px;
   color: white;
   background: blue;
+  margin-top: 0px;
+  border-radius: 4px;
+}
+
+p{
+  width: 500px;
 }
 
 .info-box{
@@ -125,12 +130,14 @@ button{
     color: white;
     display: flex;
     align-items: center;
+    border-radius: 8px;
     padding: 36px;
     margin: 80px;
 }
 
 .signup-box button{
-  background-color: rgb(128, 166, 231)
+  background-color: rgb(128, 166, 231);
+  border-radius: 8px;
 }
 
 .footer-box{
