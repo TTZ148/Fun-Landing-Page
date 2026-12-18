@@ -1,5 +1,5 @@
 body {
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  font-family: -apple-system, Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
   margin: 0;
   min-height: 100vh;
   display: flex;
@@ -8,7 +8,7 @@ body {
 }
 
 .header-box{
-  background-color: navy;
+  background-color: rgb(31, 41, 55);
   display: flex;
 }
 
@@ -20,7 +20,8 @@ body {
 
 h1{
   margin-left: 250px;
-  color: white; 
+  color: rgb(249, 250, 248);
+  font-size: 24px;
 }
 
 ul{
@@ -37,16 +38,37 @@ a{
 }
 
 .welcome-box{
-  background-color: navy;
-  border-top: 50px solid navy;
+  background-color: rgb(31, 41, 55);;
+  border-top: 80px solid rgb(31, 41, 55);
   color: white;
   display: flex;
   justify-content: space-evenly;
+  border-bottom: 80px solid rgb(31, 41, 55);
 }
 
 .welcome-container{
   height: 90px;
   width: 300px;
+}
+
+.welcome-text{
+  width: 600px;
+  display: flex;
+  flex-direction: column;
+  align-content: space-evenly;
+}
+
+.welcome-text p{
+  font-size: 18px;
+  width: 650px;
+  color: rgb(229, 231, 235);
+}
+
+h2{
+  font-size: 48px;
+  font-weight: 900;
+  color: rgb(249, 250, 248);
+  margin: 0px;
 }
 
 img{
@@ -58,8 +80,8 @@ button{
   width: 75px;
   color: white;
   background: blue;
-  margin-top: 0px;
   border-radius: 4px;
+  margin-top: 10px;
 }
 
 p{
@@ -73,6 +95,12 @@ p{
   align-items: center;
 }
 
+h3{
+  color: rgb(31, 41, 55);
+  font-size: 36px;
+  font-weight: 900;
+}
+
 .more-pics{
   display: flex; 
   justify-content: center;
@@ -80,6 +108,7 @@ p{
   flex-wrap: wrap;
   gap: 48px;
   width: 100%;
+  margin-bottom: 48px;
 }
 
 .pic-container{
@@ -106,11 +135,16 @@ p{
 .inspo-box{
     display: flex;
     flex-direction: column;
-    background-color: grey;
-    height: 100px;
-    display: flex;
+    background-color: rgb(229, 231, 235);
+    height: 200px;
     justify-content: center;
     align-items: center;
+    font-size: 36px;
+    border: 24px solid rgb(229, 231, 235);
+}
+
+em{
+      font-weight: 300;
 }
 
 .inspo-box strong{
@@ -126,7 +160,7 @@ p{
 }
 
 .signup-box-content{
-    background-color: rgb(128, 166, 231);
+    background-color: rgb(56, 130, 246);
     color: white;
     display: flex;
     align-items: center;
@@ -136,12 +170,13 @@ p{
 }
 
 .signup-box button{
-  background-color: rgb(128, 166, 231);
+  background-color: rgb(56, 130, 246);
   border-radius: 8px;
+  margin-left: 50px;
 }
 
 .footer-box{
-  background-color: navy;
+  background-color: rgb(31, 41, 55);
   color: white;
   display: flex;
   justify-content: center;
